@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maxwebagency.github.io/pyatyy-kvartal/sitemap.xml
